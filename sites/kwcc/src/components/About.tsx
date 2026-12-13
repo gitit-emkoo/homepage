@@ -13,11 +13,22 @@ export default function About() {
         <dl className="about-meta about-meta--glass">
           <div>
             <dt>Company</dt>
-            <dd>{COMPANY.name}</dd>
+            <dd>
+              {COMPANY.name}
+              <span className="contact-meta__sub">{COMPANY.nameEn}</span>
+            </dd>
+          </div>
+          <div>
+            <dt>CEO</dt>
+            <dd>{COMPANY.ceo}</dd>
           </div>
           <div>
             <dt>Biz No.</dt>
             <dd>{COMPANY.bizNumber}</dd>
+          </div>
+          <div>
+            <dt>Address</dt>
+            <dd>{COMPANY.address}</dd>
           </div>
           <div>
             <dt>Email</dt>
